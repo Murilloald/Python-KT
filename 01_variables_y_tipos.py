@@ -17,7 +17,8 @@ temperatura = -3.5
 # Cadena de texto (str): texto entre comillas
 nombre = "Ana"
 apellido = 'García'
-mensaje = "Hola, mundo"
+mensaje = "Hola, israel mundo"
+numero = "123"  
 
 # Booleano (bool): True o False (con mayúscula)
 es_activo = True
@@ -70,8 +71,8 @@ print(numero_int + 8)   # 50
 print(f"El número es: {de_vuelta}")
 
 # --- ENTRADA DEL USUARIO (descomenta para probar) ---
-# nombre_usuario = input("¿Cómo te llamas? ")
-# print(f"Hola, {nombre_usuario}!")
+nombre_usuario = input("¿Cómo te llamas? ")
+print(f"Hola, {nombre_usuario}!")
 
 
 # ============================================================
