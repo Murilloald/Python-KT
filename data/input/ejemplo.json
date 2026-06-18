@@ -1,0 +1,22 @@
+{
+    "id": 12847,
+    "nombre": "Carlos Mendez",
+    "email": "carlos.mendez@email.com",
+    "edad": 28,
+    "activo": true,
+    "ciudad": "Santiago de Querétaro",
+    "ocupacion": "Desarrollador",
+    "salario": 4500.50,
+    "habilidades": [
+        "Python",
+        "JavaScript",
+        "SQL",
+        "React"
+    ],
+    "contactos": {
+        "telefono": "+52 5551234567",
+        "linkedin": "https://linkedin.com/in/carlosmendez"
+    },
+    "fecha_registro": "2024-01-15T10:30:00Z",
+    "calificacion": 4.8
+}

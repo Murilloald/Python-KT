@@ -8,9 +8,6 @@ __pycache__/
 *.py[cod]
 *.pyo
 
-# Archivos generados por el proyecto
-data/
-
 # Tareas de los participantes
 resultados/
 tasks/
